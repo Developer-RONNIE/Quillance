@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import "./globals.css";
+import "./global.css";
 import { NavbarSection } from "./sections/NavbarSection";
 import FooterSection from "./sections/FooterSection";
 import WhatsAppWidget from "@/components/WhatsAppWidget";
